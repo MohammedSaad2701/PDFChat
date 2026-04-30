@@ -210,7 +210,7 @@ function App() {
             </div>
             <div>
               <h1 className="text-[22px] font-semibold leading-none text-slate-900">
-                PDF Chat Frontend
+                PDF Chat
               </h1>
             </div>
           </div>
@@ -392,7 +392,7 @@ function App() {
                     <path
                       strokeLinecap="round"
                       strokeLinejoin="round"
-                      d="m4 12 15-7-4 7 4 7-15-7Zm0 0h11"
+                      d="m20 12-15-7 4 7-4 7 15-7Zm0 0H9"
                     />
                   </svg>
                 </button>
