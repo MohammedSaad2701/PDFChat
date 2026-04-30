@@ -206,11 +206,11 @@ function App() {
         <div className="mx-auto flex max-w-[1480px] items-center justify-between px-8 py-6">
           <div className="flex items-center gap-4">
             <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#4b98c4] text-[18px] font-semibold text-white">
-              P
+              Č
             </div>
             <div>
               <h1 className="text-[22px] font-semibold leading-none text-slate-900">
-                PDF Chat
+                ChatPDF
               </h1>
             </div>
           </div>
