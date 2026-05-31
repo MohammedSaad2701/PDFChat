@@ -1,4 +1,4 @@
-# PDF-Constrained Groq Chatbot
+# PDF-Constrained Chatbot
 
 Simple local setup for a PDF chatbot that answers only from uploaded PDF content.
 
